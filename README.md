@@ -14,7 +14,7 @@ Sends automatic email alerts and triggers alarm on threat detection.
 - 🌐 Web Dashboard with Login/Signup
 
 ## Technologies Used
-- 
+- Python
 - Flask
 - YOLOv8
 - OpenCV
