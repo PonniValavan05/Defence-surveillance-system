@@ -9,7 +9,7 @@ Sends automatic email alerts and triggers alarm on threat detection.
 - 👤 Face Recognition (Known vs Unknown/Intruder)
 - 🔫 Weapon Detection (Gun, Knife, Pistol, Rifle)
 - 🔥 Fire Detection
-- 📧 Automatic Email 
+- 📧 Automatic Email Alerts
 - 🔔 Alarm Sound on Threat Detection
 - 🌐 Web Dashboard with Login/Signup
 
